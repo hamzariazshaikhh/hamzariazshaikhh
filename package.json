@@ -1,0 +1,12 @@
+{
+  "name": "hamzariazshaikh-profile",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "GitHub profile README for hamzariazshaikh, rendered as a static page for preview.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs"
+  }
+}
