@@ -106,7 +106,7 @@ export function renderPage(markdown) {
 </head>
 <body>
   <div class="topbar">
-    <a class="repo" href="https://github.com/hamzariazshaikh/hamzariazshaikh">hamzariazshaikh/hamzariazshaikh</a>
+    <a class="repo" href="https://github.com/hamzariazshaikhh/hamzariazshaikh">hamzariazshaikh/hamzariazshaikh</a>
     <span class="note">GitHub profile README — rendered preview</span>
   </div>
   <main>
